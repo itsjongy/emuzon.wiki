@@ -1,2 +1,2 @@
-![image](https://user-images.githubusercontent.com/93240032/163061626-a7d5371a-e0f0-41b3-94ab-61e9e0d5d0d1.png)
+![image](https://user-images.githubusercontent.com/93240032/163073252-6e3dd1eb-db1d-46bd-9e80-abe682d9fbf0.png)
 https://drawsql.app/app-academy-44/diagrams/amazan
