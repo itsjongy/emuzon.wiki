@@ -18,11 +18,15 @@ amazan is a clone of Amazon!
 - Users can update their cart with quantity of items.
 - Users can delete items from their cart.
 
-## 5. Payment
-- Users can insert their personal information to checkout their cart.
-- Users can edit their personal information in the checkout.
+## 5. Orders
 
-## 6. Production README
+
+## 6. Reviews
+- Users can create a review for a product.
+- Users can edit their review of a product.
+- Users can delete their review of a product.
+
+## 7. Production README
 - Brief explanation of what the app is and does.
 - How to start development environment
 - Technologies used
