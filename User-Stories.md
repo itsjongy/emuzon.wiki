@@ -13,17 +13,17 @@ Signed in users will have access to all app functionalities.
 -- inputted credentials are incorrect
 - When users successfully enter valid credentials and click the "Log In" button, they will be redirected to the homepage.
 - Once signed in, users will see:
--- A nav bar with categories, search bar, and other user related buttons.
--- A list of items on the home page.
+-- nav bar with categories, search bar, and other user related buttons.
+-- list of items on the home page.
 
 ## Sign Up
 Unregistered users can sign up through a sign up form.
 - Once the user navigates to the sign up form, there will be a link ("Already have an account?") that will lead them back to the sign in form
 - Sign up acceptance criteria includes:
--- A valid email address that includes '@' and '.' with no spaces
--- A username
--- A password that has at least 6 characters
--- The confirm password field must match the first password field
+-- valid email address that includes '@' and '.' with no spaces
+-- username
+-- password that has at least 6 characters
+-- confirm password field that must match the first password field
 - If any sign up acceptance criteria is not met, errors will display, and the form is then re-rendered with the user's filled fields to edit.
 - After fulfilling acceptance criteria and clicking the "Sign Up" button, an account is created and the user is signed in with created credentials.
 
