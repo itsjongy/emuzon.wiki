@@ -10,6 +10,7 @@ amazan is a clone of Amazon!
 
 ## 3. Reviews
 - Users can create their reviews of the product.
+- Users can view all reviews of the product.
 - Users can update their reviews of the product.
 - Users can delete their reviews of the product.
 
@@ -19,12 +20,11 @@ amazan is a clone of Amazon!
 - Users can delete items from their cart.
 
 ## 5. Orders
-
+- Users can create product orders.
 
 ## 6. Reviews
-- Users can create a review for a product.
-- Users can edit their review of a product.
-- Users can delete their review of a product.
+- Users can leave product ratings.
+- Users can view the product ratings of a product.
 
 ## 7. Production README
 - Brief explanation of what the app is and does.
