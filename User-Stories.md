@@ -9,21 +9,21 @@ Signed in users will have access to all app functionalities.
 - The landing page will show a sign in form that will have have a link ("Don't have an account?") that will lead to the sign up form.
 - The sign in form will ask for a valid username and password.
 - Error messages will render if:
--- user inputs blank field
--- inputted credentials are incorrect
+  - user inputs blank field
+  - inputted credentials are incorrect
 - When users successfully enter valid credentials and click the "Log In" button, they will be redirected to the homepage.
 - Once signed in, users will see:
--- nav bar with categories, search bar, and other user related buttons.
--- list of items on the home page.
+  - nav bar with categories, search bar, and other user related buttons.
+  - list of items on the home page.
 
 ## Sign Up
 Unregistered users can sign up through a sign up form.
 - Once the user navigates to the sign up form, there will be a link ("Already have an account?") that will lead them back to the sign in form
 - Sign up acceptance criteria includes:
--- valid email address that includes '@' and '.' with no spaces
--- username
--- password that has at least 6 characters
--- confirm password field that must match the first password field
+  - valid email address that includes '@' and '.' with no spaces
+  - username
+  - password that has at least 6 characters
+  - confirm password field that must match the first password field
 - If any sign up acceptance criteria is not met, errors will display, and the form is then re-rendered with the user's filled fields to edit.
 - After fulfilling acceptance criteria and clicking the "Sign Up" button, an account is created and the user is signed in with created credentials.
 
