@@ -16,9 +16,8 @@ Signed in users will have access to all app functionalities.
 -- A nav bar with categories, search bar, and other user related buttons.
 -- A list of items on the home page.
 
-##Sign Up
+## Sign Up
 Unregistered users can sign up through a sign up form.
-
 - Once the user navigates to the sign up form, there will be a link ("Already have an account?") that will lead them back to the sign in form
 - Sign up acceptance criteria includes:
 -- A valid email address that includes '@' and '.' with no spaces
@@ -30,5 +29,4 @@ Unregistered users can sign up through a sign up form.
 
 ## Demo User
 If users do not have an account and do not want to create an account, they can log in as a demo user to explore the site's functionality.
-
 - A demo user login button is available on the log in page.
